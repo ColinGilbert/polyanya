@@ -25,7 +25,7 @@ recast = ["dep:rerecast"]
 spade = { version = "2.15.1" }
 tracing = { version = "0.1", optional = true }
 hashbrown = { version = "0.17" }
-glam = { version = "0.34", features = ["approx-05"] }
+glam = { version = "0.33.12", features = ["approx"] }
 smallvec = { version = "1.16", features = ["union", "const_generics"] }
 rstar = { version = "0.14" }
 serde = { version = "1.0", features = ["derive"], optional = true }
