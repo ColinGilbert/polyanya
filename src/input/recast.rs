@@ -1,9 +1,7 @@
 use std::collections::HashSet;
-
-use glam::{Vec2, Vec3Swizzles};
+use glam::Vec2;
 use hashbrown::HashMap;
 use thiserror::Error;
-
 pub use rerecast::DetailNavmesh as RecastPolyMeshDetail;
 pub use rerecast::PolygonNavmesh as RecastPolyMesh;
 
@@ -373,7 +371,7 @@ impl TryFrom<RecastFullMesh> for Mesh {
                         .enumerate()
                         .map(|(vertex_index, vertex)| {
                             Vertex::new(
-                                vertex.xz(),
+                                Vec2::new(vertex.x, vertex.z),
                                 vertex_to_all_polygons[vertex_index]
                                     .iter()
                                     .filter_map(|&polygon_index| {
